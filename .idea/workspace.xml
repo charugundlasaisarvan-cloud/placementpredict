@@ -4,17 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c46f26fa-8507-49d2-b836-12f840c4ed6e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/placementpredict.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    <list default="true" id="c46f26fa-8507-49d2-b836-12f840c4ed6e" name="Changes" comment="project  initial structure created">
+      <change afterPath="$PROJECT_DIR$/app/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/.gitkeep" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,9 +22,80 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "charugundlasaisarvan-cloud"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/charugundlasaisarvan-cloud/placementpredict.git",
+    "accountId": "7a93fa0f-fe90-4872-afa8-e578a9edce9b"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000188641978" />
+      <entry key="S5" value="1.0008614857885154" />
+      <entry key="S10" value="1.0368107109664804" />
+      <entry key="S30" value="1.9350087132816949" />
+      <entry key="S60" value="3.9541169767735695" />
+      <entry key="M2" value="6.668989577608504" />
+      <entry key="M5" value="10.835161954745244" />
+      <entry key="M10" value="14.610626262754336" />
+      <entry key="M15" value="16.661921315490517" />
+      <entry key="M30" value="19.373382408989112" />
+      <entry key="H1" value="21.052816206810427" />
+      <entry key="H2" value="21.990133783303644" />
+      <entry key="H4" value="22.48562144827639" />
+      <entry key="D1" value="22.912925089769566" />
+      <entry key="W1" value="22.987527341574697" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="8.792505164758965E-24" />
+      <entry key="MS500" value="2.448668656183717E-5" />
+      <entry key="S2" value="0.07916362097218753" />
+      <entry key="S5" value="0.4965924732770676" />
+      <entry key="S10" value="0.9763477355686261" />
+      <entry key="S30" value="1.567339925837151" />
+      <entry key="S60" value="1.7694447430127331" />
+      <entry key="M2" value="1.880912247958536" />
+      <entry key="M5" value="1.9514157916645616" />
+      <entry key="M10" value="1.9755467248870042" />
+      <entry key="M15" value="1.9836617760729867" />
+      <entry key="M30" value="1.9918128112438303" />
+      <entry key="H1" value="1.995901875791168" />
+      <entry key="H2" value="1.9979498041059678" />
+      <entry key="H4" value="1.9989746184389103" />
+      <entry key="D1" value="1.9998290636681537" />
+      <entry key="W1" value="1.9999755795588168" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.586370339039402E-9" />
+      <entry key="MS500" value="0.021493176689723916" />
+      <entry key="S2" value="0.4085174585553621" />
+      <entry key="S5" value="0.9825053700903024" />
+      <entry key="S10" value="1.611005305654806" />
+      <entry key="S30" value="3.3021242299731837" />
+      <entry key="S60" value="5.610769286096396" />
+      <entry key="M2" value="8.48956992121244" />
+      <entry key="M5" value="12.76088810357512" />
+      <entry key="M10" value="16.57269186282677" />
+      <entry key="M15" value="18.636365622895074" />
+      <entry key="M30" value="21.360433909909943" />
+      <entry key="H1" value="23.04629001010496" />
+      <entry key="H2" value="23.986856292532813" />
+      <entry key="H4" value="24.48397891120057" />
+      <entry key="D1" value="24.91265078963364" />
+      <entry key="W1" value="24.98748814228727" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 7,
@@ -74,10 +140,23 @@
       <option name="presentableId" value="Default" />
       <updated>1785219728148</updated>
     </task>
+    <task id="LOCAL-00001" summary="project  initial structure created">
+      <option name="closed" value="true" />
+      <created>1785221280270</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1785221280270</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="project  initial structure created" />
+    <option name="LAST_COMMIT_MESSAGE" value="project  initial structure created" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
