@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Home | Placement Prediction System{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-copy">
+        <p class="eyebrow">Machine Learning Project</p>
+        <h1>Placement Prediction System</h1>
+        <p class="lead">
+            Estimate a student's placement likelihood with a simple Flask-based
+            prediction interface.
+        </p>
+        <a class="primary-action" href="#prediction">Get Started</a>
+    </div>
+
+    <div class="summary-panel" aria-label="Project highlights">
+        <div>
+            <span class="metric">Flask</span>
+            <span class="label">Web Framework</span>
+        </div>
+        <div>
+            <span class="metric">ML</span>
+            <span class="label">Prediction Model</span>
+        </div>
+        <div>
+            <span class="metric">Student</span>
+            <span class="label">Placement Focus</span>
+        </div>
+    </div>
+</section>
+
+<section class="content-section" id="prediction">
+    <h2>Prediction Workflow</h2>
+    <p>
+        Add a form here to collect student academic and skill details, then pass
+        those inputs to your trained placement model.
+    </p>
+</section>
+{% endblock %}
