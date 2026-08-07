@@ -5,9 +5,26 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c46f26fa-8507-49d2-b836-12f840c4ed6e" name="Changes" comment="web application created">
+      <change afterPath="$PROJECT_DIR$/app/static/charts/CGPA_Histogram.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/charts/CGPA_vs_Aptitude_Test_Score.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/charts/CGPA_vs_PlacementStatus.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/charts/Gender_Count.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/charts/Placement_Status.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/charts/correlation_heatmap.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/home_animations.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/templates/load_dataset.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/templates/placeholder.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask-server.err.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask-server.out.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/results/images/CGPA_Histogram.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/results/images/CGPA_vs_Aptitude_Test_Score.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/results/images/CGPA_vs_PlacementStatus.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/results/images/Gender_Count.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/results/images/Placement_Status.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/results/images/correlation_heatmap.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ML_Models/logistic_regression.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/templates/eda.html" beforeDir="false" afterPath="$PROJECT_DIR$/app/templates/eda.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/data/eda.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/data/eda.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/app.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,7 +32,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="31" />
+    <option name="cachedIndexableFilesCount" value="39" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -45,61 +62,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.043313757369261" />
-      <entry key="MS500" value="2.215049640481542" />
-      <entry key="S2" value="6.442938815093929" />
-      <entry key="S5" value="11.404421533062557" />
-      <entry key="S10" value="14.782364180115461" />
-      <entry key="S30" value="18.10574192961353" />
-      <entry key="S60" value="21.38570128879989" />
-      <entry key="M2" value="30.962194632204454" />
-      <entry key="M5" value="52.50294407544707" />
-      <entry key="M10" value="82.84358545701774" />
-      <entry key="M15" value="111.10008699100315" />
-      <entry key="M30" value="182.52426312598317" />
-      <entry key="H1" value="281.88027171311984" />
-      <entry key="H2" value="382.07088546653836" />
-      <entry key="H4" value="457.18975223112386" />
-      <entry key="D1" value="539.0177306799086" />
-      <entry key="W1" value="555.2287009465422" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000504775005152" />
+      <entry key="S2" value="1.0843069088965602" />
+      <entry key="S5" value="1.3933056598675988" />
+      <entry key="S10" value="1.919664430081328" />
+      <entry key="S30" value="4.868429872642135" />
+      <entry key="S60" value="11.55624796501293" />
+      <entry key="M2" value="23.714129389863672" />
+      <entry key="M5" value="48.497840219127696" />
+      <entry key="M10" value="87.89255431691087" />
+      <entry key="M15" value="125.72173861680943" />
+      <entry key="M30" value="220.13665449871004" />
+      <entry key="H1" value="348.35390914750695" />
+      <entry key="H2" value="480.4009365064221" />
+      <entry key="H4" value="582.5412610746076" />
+      <entry key="D1" value="696.9881918666731" />
+      <entry key="W1" value="720.0458028714567" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="7.383945200702667E-167" />
-      <entry key="S30" value="4.195305630720599E-56" />
-      <entry key="S60" value="2.0521187406782127E-28" />
-      <entry key="M2" value="1.5203642438658424E-14" />
-      <entry key="M5" value="4.6111824928792715E-6" />
-      <entry key="M10" value="0.004640250896529486" />
-      <entry key="M15" value="0.055467683349774664" />
-      <entry key="M30" value="0.7763039185493392" />
-      <entry key="H1" value="3.107214852593365" />
-      <entry key="H2" value="6.321741262017443" />
-      <entry key="H4" value="9.053655156041765" />
-      <entry key="D1" value="12.237127837368007" />
-      <entry key="W1" value="12.888117844255776" />
+      <entry key="MS100" value="1.6146360897515014E-11" />
+      <entry key="MS500" value="0.006944083446613831" />
+      <entry key="S2" value="0.28867138292217315" />
+      <entry key="S5" value="0.6083611793170338" />
+      <entry key="S10" value="0.7799751159817594" />
+      <entry key="S30" value="0.9222632724223814" />
+      <entry key="S60" value="1.0185806446119516" />
+      <entry key="M2" value="1.3290330845202094" />
+      <entry key="M5" value="2.229796935703263" />
+      <entry key="M10" value="3.3679644336314705" />
+      <entry key="M15" value="4.1328852012295325" />
+      <entry key="M30" value="5.666631760500601" />
+      <entry key="H1" value="8.308797872637815" />
+      <entry key="H2" value="11.904129134346448" />
+      <entry key="H4" value="15.117538835107911" />
+      <entry key="D1" value="19.035808513188307" />
+      <entry key="W1" value="19.85801543249277" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.08307227500256494" />
-      <entry key="MS500" value="1.7330679649425689" />
-      <entry key="S2" value="6.282230709814818" />
-      <entry key="S5" value="11.332155170146327" />
-      <entry key="S10" value="14.743985511960565" />
-      <entry key="S30" value="18.092258763929774" />
-      <entry key="S60" value="21.37862811932999" />
-      <entry key="M2" value="30.958181826595492" />
-      <entry key="M5" value="52.500703434971555" />
-      <entry key="M10" value="82.84420240940237" />
-      <entry key="M15" value="111.1485734351115" />
-      <entry key="M30" value="183.28665197656682" />
-      <entry key="H1" value="284.9696236094794" />
-      <entry key="H2" value="388.37725516335274" />
-      <entry key="H4" value="466.2331540482635" />
-      <entry key="D1" value="551.2526683843093" />
-      <entry key="W1" value="568.1164920941706" />
+      <entry key="MS100" value="1.2637511277360555E-4" />
+      <entry key="MS500" value="0.16616350403762298" />
+      <entry key="S2" value="0.7947180149813906" />
+      <entry key="S5" value="1.5732276508883467" />
+      <entry key="S10" value="2.376993854926238" />
+      <entry key="S30" value="5.545148842931509" />
+      <entry key="S60" value="12.38855118558307" />
+      <entry key="M2" value="24.904580732759467" />
+      <entry key="M5" value="50.6277040926388" />
+      <entry key="M10" value="91.18032149996696" />
+      <entry key="M15" value="129.78618030191276" />
+      <entry key="M30" value="225.75235806233545" />
+      <entry key="H1" value="356.6243327469117" />
+      <entry key="H2" value="492.2782155728916" />
+      <entry key="H4" value="597.6421840814811" />
+      <entry key="D1" value="716.020609163738" />
+      <entry key="W1" value="739.903315575307" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -114,26 +131,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.app.executor&quot;: &quot;Run&quot;,
-    &quot;Python.eda.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.app.executor": "Run",
+    "Python.eda.executor": "Run",
+    "Python.preprocess.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
-  <component name="RunManager">
+}]]></component>
+  <component name="RunManager" selected="Python.app">
     <configuration name="app" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="placementpredict" />
       <option name="ENV_FILES" value="" />
@@ -158,9 +176,34 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="preprocess" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="placementpredict" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/data" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/data/preprocess.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
         <item itemvalue="Python.app" />
+        <item itemvalue="Python.preprocess" />
       </list>
     </recent_temporary>
   </component>
@@ -211,7 +254,15 @@
       <option name="project" value="LOCAL" />
       <updated>1786093571789</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="web application created">
+      <option name="closed" value="true" />
+      <created>1786095276241</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1786095276241</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
