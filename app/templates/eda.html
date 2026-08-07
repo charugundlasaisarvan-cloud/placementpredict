@@ -1,37 +1,59 @@
 {% extends "base.html" %}
 
 {% block content %}
-<h1 class="main-title">Exploratory Data Analysis (EDA)</h1>
 
-<div class="eda-grid">
-    <div class="eda-item">
-        <h3>CGPA Distribution</h3>
-        <img src="{{ url_for('results_images', filename='CGPA_Histogram.png') }}">
-    </div>
+<div class="eda-container">
 
+    <h2>Exploratory Data Analysis</h2>
+
+    <!-- CGPA vs Aptitude Test Score -->
     <div class="eda-item">
         <h3>CGPA vs Aptitude Test Score</h3>
-        <img src="{{ url_for('results_images', filename='CGPA_vs_Aptitude_Test_Score.png') }}">
+        <img
+            src="{{ url_for('static', filename='charts/CGPA_vs_Aptitude_Test_Score.png') }}"
+            alt="CGPA vs Aptitude Test Score">
     </div>
 
+    <!-- CGPA vs Placement Status -->
     <div class="eda-item">
         <h3>CGPA vs Placement Status</h3>
-        <img src="{{ url_for('results_images', filename='CGPA_vs_PlacementStatus.png') }}">
+        <img
+            src="{{ url_for('static', filename='charts/CGPA_vs_PlacementStatus.png') }}"
+            alt="CGPA vs Placement Status">
     </div>
 
+    <!-- Correlation Heatmap -->
     <div class="eda-item">
         <h3>Correlation Heatmap</h3>
-        <img src="{{ url_for('results_images', filename='correlation_heatmap.png') }}">
+        <img
+            src="{{ url_for('static', filename='charts/correlation_heatmap.png') }}"
+            alt="Correlation Heatmap">
     </div>
 
+    <!-- Gender Distribution -->
     <div class="eda-item">
         <h3>Gender Distribution</h3>
-        <img src="{{ url_for('results_images', filename='Gender_Count.png') }}">
+        <img
+            src="{{ url_for('static', filename='charts/Gender_Count.png') }}"
+            alt="Gender Distribution">
     </div>
 
+    <!-- Placement Status Distribution -->
     <div class="eda-item">
         <h3>Placement Status Distribution</h3>
-        <img src="{{ url_for('results_images', filename='Placement_Status.png') }}">
+        <img
+            src="{{ url_for('static', filename='charts/Placement_Status.png') }}"
+            alt="Placement Status Distribution">
     </div>
+
+    <!-- CGPA Histogram -->
+    <div class="eda-item">
+        <h3>CGPA Histogram</h3>
+        <img
+            src="{{ url_for('static', filename='charts/CGPA_Histogram.png') }}"
+            alt="CGPA Histogram">
+    </div>
+
 </div>
+
 {% endblock %}

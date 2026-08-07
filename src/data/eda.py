@@ -7,7 +7,7 @@ import seaborn as sns
 from src.data.load_data import load_data
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-BASE_DIR = os.path.join(PROJECT_ROOT, "results", "images")
+BASE_DIR = r"C:\Users\charu\PycharmProjects\placementpredict\app\static\charts"
 os.makedirs(BASE_DIR, exist_ok=True)
 
 def basic_eda(df):
