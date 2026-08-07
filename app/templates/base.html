@@ -1,20 +1,40 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% block title %}Placement Prediction System{% endblock %}</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Prediction System</title>
+    <!-- CSS File -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-    <header class="site-header">
-        <nav class="nav">
-            <a class="brand" href="{{ url_for('home') }}">Placement Predictor</a>
-        </nav>
-    </header>
+    <!-- Header -->
+    <header>
+        <h1>Placement Prediction System</h1>
+        <p>Machine Learning Project using Flask</p>
 
-    <main class="page-shell">
-        {% block content %}{% endblock %}
-    </main>
+    </header>
+    <hr>
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="/">Home</a> |
+        <a href="/dataset">Dataset</a> |
+        <a href="/eda">EDA</a> |
+        <a href="/preprocessing">Preprocessing</a> |
+        <a href="/models">Models</a> |
+        <a href="/evaluation">Evaluation</a> |
+        <a href="/comparison">Comparison</a> |
+        <a href="/prediction">Prediction</a>
+    </nav>
+    <hr>
+    <!-- Page Content -->
+    <div class="main-content">
+        {% block content %}
+
+        {% endblock %}
+    </div>
+
+    {% block scripts %}
+    {% endblock %}
 </body>
 </html>

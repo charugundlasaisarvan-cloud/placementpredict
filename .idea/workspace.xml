@@ -4,12 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c46f26fa-8507-49d2-b836-12f840c4ed6e" name="Changes" comment="project  initial structure updated">
-      <change afterPath="$PROJECT_DIR$/app/app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/static/css/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/templates/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/templates/home.html" afterDir="false" />
+    <list default="true" id="c46f26fa-8507-49d2-b836-12f840c4ed6e" name="Changes" comment="web application created">
+      <change afterPath="$PROJECT_DIR$/app/templates/eda.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/placement_data.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/eda.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/load_data.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/static/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/app/static/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/templates/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/app/templates/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/app/templates/home.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,7 +22,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="13" />
+    <option name="cachedIndexableFilesCount" value="31" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -47,61 +52,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.232020517385766" />
-      <entry key="MS500" value="2.1758644031546472" />
-      <entry key="S2" value="6.005419566670045" />
-      <entry key="S5" value="9.537962804599692" />
-      <entry key="S10" value="11.46519171224542" />
-      <entry key="S30" value="13.448029431107408" />
-      <entry key="S60" value="17.869221397065754" />
-      <entry key="M2" value="29.61423913342605" />
-      <entry key="M5" value="52.37307384878914" />
-      <entry key="M10" value="76.96143097004864" />
-      <entry key="M15" value="97.48630507006251" />
-      <entry key="M30" value="138.82220685939618" />
-      <entry key="H1" value="175.77426631436822" />
-      <entry key="H2" value="201.18057828771472" />
-      <entry key="H4" value="216.18331840193252" />
-      <entry key="D1" value="230.06108235672713" />
-      <entry key="W1" value="232.5766787853047" />
+      <entry key="MS100" value="1.0359606025439363" />
+      <entry key="MS500" value="2.292648615133884" />
+      <entry key="S2" value="6.379245579967039" />
+      <entry key="S5" value="11.086444490432715" />
+      <entry key="S10" value="14.226920188410912" />
+      <entry key="S30" value="17.28771682928426" />
+      <entry key="S60" value="20.4938483650023" />
+      <entry key="M2" value="30.04156491104553" />
+      <entry key="M5" value="51.557473579307775" />
+      <entry key="M10" value="81.88690054828541" />
+      <entry key="M15" value="110.13892998425536" />
+      <entry key="M30" value="181.55628092061775" />
+      <entry key="H1" value="280.90504187380327" />
+      <entry key="H2" value="381.0876879619781" />
+      <entry key="H4" value="456.19980946985737" />
+      <entry key="D1" value="538.0197075338492" />
+      <entry key="W1" value="554.2289918629945" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="3.9106360155805774E-203" />
-      <entry key="S2" value="2.512071126280469E-51" />
-      <entry key="S5" value="6.408336507759998E-21" />
-      <entry key="S10" value="1.0156216191970809E-10" />
-      <entry key="S30" value="7.185736146540266E-4" />
-      <entry key="S60" value="0.037772270544562246" />
-      <entry key="M2" value="0.27844296234235466" />
-      <entry key="M5" value="1.074630010583017" />
-      <entry key="M10" value="2.327360270000002" />
-      <entry key="M15" value="3.528362286723723" />
-      <entry key="M30" value="6.078368263626781" />
-      <entry key="H1" value="8.400706761688316" />
-      <entry key="H2" value="10.00053309344356" />
-      <entry key="H4" value="10.94412617791057" />
-      <entry key="D1" value="11.815633406285245" />
-      <entry key="W1" value="11.973448320320403" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="7.622117488199806E-167" />
+      <entry key="S30" value="4.239936277223967E-56" />
+      <entry key="S60" value="2.063005324302709E-28" />
+      <entry key="M2" value="1.5243917103267246E-14" />
+      <entry key="M5" value="4.616064650551259E-6" />
+      <entry key="M10" value="0.0046427067138054" />
+      <entry key="M15" value="0.05548725218853722" />
+      <entry key="M30" value="0.7764408453656783" />
+      <entry key="H1" value="3.1074888704540973" />
+      <entry key="H2" value="6.322020005507898" />
+      <entry key="H4" value="9.053854754500236" />
+      <entry key="D1" value="12.237172800596927" />
+      <entry key="W1" value="12.888124609270855" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1587038717522844" />
-      <entry key="MS500" value="2.15425322272476" />
-      <entry key="S2" value="5.991896393031788" />
-      <entry key="S5" value="9.52955331922285" />
-      <entry key="S10" value="11.460168640924788" />
-      <entry key="S30" value="13.445765724614171" />
-      <entry key="S60" value="17.89202157728154" />
-      <entry key="M2" value="29.851231143038326" />
-      <entry key="M5" value="53.390068757789976" />
-      <entry key="M10" value="79.23081826935758" />
-      <entry key="M15" value="100.95952443143295" />
-      <entry key="M30" value="144.8570494251686" />
-      <entry key="H1" value="184.1464000406717" />
-      <entry key="H2" value="211.1645519409473" />
-      <entry key="H4" value="227.11850477866778" />
-      <entry key="D1" value="241.87512512361764" />
-      <entry key="W1" value="244.54989727962118" />
+      <entry key="MS100" value="0.9868884459196666" />
+      <entry key="MS500" value="2.270085219056397" />
+      <entry key="S2" value="6.3629143830873245" />
+      <entry key="S5" value="11.07499223782574" />
+      <entry key="S10" value="14.21955902459635" />
+      <entry key="S30" value="17.284728461352444" />
+      <entry key="S60" value="20.49204271770804" />
+      <entry key="M2" value="30.040190489650787" />
+      <entry key="M5" value="51.55628933131281" />
+      <entry key="M10" value="81.88804706953454" />
+      <entry key="M15" value="110.18778633135821" />
+      <entry key="M30" value="182.3189806266392" />
+      <entry key="H1" value="283.994754400345" />
+      <entry key="H2" value="387.3943798173414" />
+      <entry key="H4" value="465.24343270558273" />
+      <entry key="D1" value="550.2546938677602" />
+      <entry key="W1" value="567.1167903003696" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -116,28 +121,60 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.app.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.eda.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
+  <component name="RunManager">
+    <configuration name="app" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="placementpredict" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/app" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app/app.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.app" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+        <option value="bundled-python-sdk-50341a9f1f9c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.26222.68" />
       </set>
     </attachedChunks>
   </component>
@@ -165,7 +202,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785222191793</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="web application created">
+      <option name="closed" value="true" />
+      <created>1785308324120</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1785308324120</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -174,7 +219,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="project  initial structure created" />
     <MESSAGE value="project  initial structure updated" />
-    <option name="LAST_COMMIT_MESSAGE" value="project  initial structure updated" />
+    <MESSAGE value="web application created" />
+    <option name="LAST_COMMIT_MESSAGE" value="web application created" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
