@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="content-card">
+    <h2>Machine Learning Models</h2>
+    <p class="description">
+        Our primary classification algorithm is a <strong>Logistic Regression</strong> classifier. It is optimized to predict binary outcomes (placed vs. not placed) by calculating probability scores.
+    </p>
+
+    <!-- Model Stats -->
+    <div style="margin: 30px 0; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+        <div style="background: #2c3e50; color: #fff; padding: 15px 20px; font-weight: bold;">
+            Model Details & Status
+        </div>
+        <div style="padding: 20px;">
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid #edf2f7; padding: 10px 0;">
+                <span style="font-weight: 600; color: #4a5568;">Algorithm</span>
+                <span style="color: #2b6cb0; font-weight: bold;">Logistic Regression Classifier</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid #edf2f7; padding: 10px 0;">
+                <span style="font-weight: 600; color: #4a5568;">Framework</span>
+                <span style="color: #2d3748;">scikit-learn (sklearn.linear_model)</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid #edf2f7; padding: 10px 0;">
+                <span style="font-weight: 600; color: #4a5568;">Target Variable</span>
+                <span style="color: #e53e3e; font-weight: bold;">PlacementStatus (0 = Not Placed, 1 = Placed)</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid #edf2f7; padding: 10px 0;">
+                <span style="font-weight: 600; color: #4a5568;">Feature Dimension</span>
+                <span style="color: #2d3748;">49 Input Features (after encoding)</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding: 10px 0;">
+                <span style="font-weight: 600; color: #4a5568;">Training Status</span>
+                <span style="background: #48bb78; color: #fff; padding: 2px 8px; border-radius: 20px; font-size: 0.85rem; font-weight: bold;">Trained & Serialized</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hyperparameters -->
+    <h3>Model Hyperparameters</h3>
+    <p>The model was trained with the following scikit-learn parameter configurations:</p>
+    <div style="margin: 20px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px;">
+        {% for key, val in hyperparameters.items() %}
+            {% if key in ['C', 'penalty', 'solver', 'max_iter', 'random_state', 'tol'] %}
+            <div style="background: #f7fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px; text-align: center;">
+                <div style="font-size: 0.8rem; text-transform: uppercase; color: #a0aec0; font-weight: bold;">{{ key }}</div>
+                <div style="font-size: 1.1rem; color: #2d3748; font-weight: bold; margin-top: 5px;">{{ val }}</div>
+            </div>
+            {% endif %}
+        {% endfor %}
+    </div>
+
+    <!-- Coefficients/Weights discussion -->
+    <h3 style="margin-top: 30px;">Interpretability</h3>
+    <p>
+        One of the core advantages of Logistic Regression is its high transparency. The model assigns coefficients (weights) to each input feature. Positive weights increase the probability of placement, while negative weights decrease it. For example:
+    </p>
+    <ul style="margin: 15px 0 15px 30px; line-height: 1.8; color: #4a5568;">
+        <li><strong>CGPA & Exam Scores:</strong> Strong positive coefficients. Academic performance is heavily weighted by recruiters.</li>
+        <li><strong>Internships & Projects:</strong> Positive coefficients. Real-world experience increases placement likelihood.</li>
+        <li><strong>History of Backlogs:</strong> Strong negative coefficient. Students with backlogs face severe placement penalties.</li>
+    </ul>
+
+</div>
+{% endblock %}
